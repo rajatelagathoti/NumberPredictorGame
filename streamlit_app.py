@@ -7,6 +7,8 @@ st.set_page_config(
 )
 
 st.title("🎯 Number Predictor Game")
+st.set_page_config(page_title="NumberPredictorGame", page_icon="🧩", layout="centered")
+
 st.write("Guess a number between **1 and 100**.")
 
 # Generate random number once
